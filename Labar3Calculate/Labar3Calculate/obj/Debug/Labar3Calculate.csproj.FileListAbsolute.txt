@@ -1,0 +1,10 @@
+D:\Magomedovaraz\Labar3Calculate\Labar3Calculate\bin\Debug\Labar3Calculate.exe.config
+D:\Magomedovaraz\Labar3Calculate\Labar3Calculate\bin\Debug\Labar3Calculate.exe
+D:\Magomedovaraz\Labar3Calculate\Labar3Calculate\bin\Debug\Labar3Calculate.pdb
+D:\Magomedovaraz\Labar3Calculate\Labar3Calculate\obj\Debug\Labar3Calculate.csproj.AssemblyReference.cache
+D:\Magomedovaraz\Labar3Calculate\Labar3Calculate\obj\Debug\Labar3Calculate.Form1.resources
+D:\Magomedovaraz\Labar3Calculate\Labar3Calculate\obj\Debug\Labar3Calculate.Properties.Resources.resources
+D:\Magomedovaraz\Labar3Calculate\Labar3Calculate\obj\Debug\Labar3Calculate.csproj.GenerateResource.cache
+D:\Magomedovaraz\Labar3Calculate\Labar3Calculate\obj\Debug\Labar3Calculate.csproj.CoreCompileInputs.cache
+D:\Magomedovaraz\Labar3Calculate\Labar3Calculate\obj\Debug\Labar3Calculate.exe
+D:\Magomedovaraz\Labar3Calculate\Labar3Calculate\obj\Debug\Labar3Calculate.pdb
