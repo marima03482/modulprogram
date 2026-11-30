@@ -1,0 +1,10 @@
+D:\Magomedovaraz\laba4Calcalator\laba4Calcalator\bin\Debug\laba4Calcalator.exe.config
+D:\Magomedovaraz\laba4Calcalator\laba4Calcalator\bin\Debug\laba4Calcalator.exe
+D:\Magomedovaraz\laba4Calcalator\laba4Calcalator\bin\Debug\laba4Calcalator.pdb
+D:\Magomedovaraz\laba4Calcalator\laba4Calcalator\obj\Debug\laba4Calcalator.csproj.AssemblyReference.cache
+D:\Magomedovaraz\laba4Calcalator\laba4Calcalator\obj\Debug\laba4Calcalator.Form1.resources
+D:\Magomedovaraz\laba4Calcalator\laba4Calcalator\obj\Debug\laba4Calcalator.Properties.Resources.resources
+D:\Magomedovaraz\laba4Calcalator\laba4Calcalator\obj\Debug\laba4Calcalator.csproj.GenerateResource.cache
+D:\Magomedovaraz\laba4Calcalator\laba4Calcalator\obj\Debug\laba4Calcalator.csproj.CoreCompileInputs.cache
+D:\Magomedovaraz\laba4Calcalator\laba4Calcalator\obj\Debug\laba4Calcalator.exe
+D:\Magomedovaraz\laba4Calcalator\laba4Calcalator\obj\Debug\laba4Calcalator.pdb
