@@ -1,0 +1,10 @@
+D:\Magomedovaraz\Lab6Assah\Lab6Assah\bin\Debug\Lab6Assah.exe.config
+D:\Magomedovaraz\Lab6Assah\Lab6Assah\bin\Debug\Lab6Assah.exe
+D:\Magomedovaraz\Lab6Assah\Lab6Assah\bin\Debug\Lab6Assah.pdb
+D:\Magomedovaraz\Lab6Assah\Lab6Assah\obj\Debug\Lab6Assah.csproj.AssemblyReference.cache
+D:\Magomedovaraz\Lab6Assah\Lab6Assah\obj\Debug\Lab6Assah.Form1.resources
+D:\Magomedovaraz\Lab6Assah\Lab6Assah\obj\Debug\Lab6Assah.Properties.Resources.resources
+D:\Magomedovaraz\Lab6Assah\Lab6Assah\obj\Debug\Lab6Assah.csproj.GenerateResource.cache
+D:\Magomedovaraz\Lab6Assah\Lab6Assah\obj\Debug\Lab6Assah.csproj.CoreCompileInputs.cache
+D:\Magomedovaraz\Lab6Assah\Lab6Assah\obj\Debug\Lab6Assah.exe
+D:\Magomedovaraz\Lab6Assah\Lab6Assah\obj\Debug\Lab6Assah.pdb
