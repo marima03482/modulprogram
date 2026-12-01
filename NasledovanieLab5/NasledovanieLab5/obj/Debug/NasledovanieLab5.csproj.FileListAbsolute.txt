@@ -1,0 +1,10 @@
+D:\Magomedovaraz\NasledovanieLab5\NasledovanieLab5\bin\Debug\NasledovanieLab5.exe.config
+D:\Magomedovaraz\NasledovanieLab5\NasledovanieLab5\bin\Debug\NasledovanieLab5.exe
+D:\Magomedovaraz\NasledovanieLab5\NasledovanieLab5\bin\Debug\NasledovanieLab5.pdb
+D:\Magomedovaraz\NasledovanieLab5\NasledovanieLab5\obj\Debug\NasledovanieLab5.csproj.AssemblyReference.cache
+D:\Magomedovaraz\NasledovanieLab5\NasledovanieLab5\obj\Debug\NasledovanieLab5.Form1.resources
+D:\Magomedovaraz\NasledovanieLab5\NasledovanieLab5\obj\Debug\NasledovanieLab5.Properties.Resources.resources
+D:\Magomedovaraz\NasledovanieLab5\NasledovanieLab5\obj\Debug\NasledovanieLab5.csproj.GenerateResource.cache
+D:\Magomedovaraz\NasledovanieLab5\NasledovanieLab5\obj\Debug\NasledovanieLab5.csproj.CoreCompileInputs.cache
+D:\Magomedovaraz\NasledovanieLab5\NasledovanieLab5\obj\Debug\NasledovanieLab5.exe
+D:\Magomedovaraz\NasledovanieLab5\NasledovanieLab5\obj\Debug\NasledovanieLab5.pdb
