@@ -1,0 +1,10 @@
+D:\Magomedovaraz\AgregaLab7\AgregaLab7\bin\Debug\AgregaLab7.exe.config
+D:\Magomedovaraz\AgregaLab7\AgregaLab7\bin\Debug\AgregaLab7.exe
+D:\Magomedovaraz\AgregaLab7\AgregaLab7\bin\Debug\AgregaLab7.pdb
+D:\Magomedovaraz\AgregaLab7\AgregaLab7\obj\Debug\AgregaLab7.csproj.AssemblyReference.cache
+D:\Magomedovaraz\AgregaLab7\AgregaLab7\obj\Debug\AgregaLab7.Form1.resources
+D:\Magomedovaraz\AgregaLab7\AgregaLab7\obj\Debug\AgregaLab7.Properties.Resources.resources
+D:\Magomedovaraz\AgregaLab7\AgregaLab7\obj\Debug\AgregaLab7.csproj.GenerateResource.cache
+D:\Magomedovaraz\AgregaLab7\AgregaLab7\obj\Debug\AgregaLab7.csproj.CoreCompileInputs.cache
+D:\Magomedovaraz\AgregaLab7\AgregaLab7\obj\Debug\AgregaLab7.exe
+D:\Magomedovaraz\AgregaLab7\AgregaLab7\obj\Debug\AgregaLab7.pdb
