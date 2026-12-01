@@ -1,0 +1,10 @@
+D:\Magomedovaraz\kompaziLab8\kompaziLab8\bin\Debug\kompaziLab8.exe.config
+D:\Magomedovaraz\kompaziLab8\kompaziLab8\bin\Debug\kompaziLab8.exe
+D:\Magomedovaraz\kompaziLab8\kompaziLab8\bin\Debug\kompaziLab8.pdb
+D:\Magomedovaraz\kompaziLab8\kompaziLab8\obj\Debug\kompaziLab8.csproj.AssemblyReference.cache
+D:\Magomedovaraz\kompaziLab8\kompaziLab8\obj\Debug\kompaziLab8.Form1.resources
+D:\Magomedovaraz\kompaziLab8\kompaziLab8\obj\Debug\kompaziLab8.Properties.Resources.resources
+D:\Magomedovaraz\kompaziLab8\kompaziLab8\obj\Debug\kompaziLab8.csproj.GenerateResource.cache
+D:\Magomedovaraz\kompaziLab8\kompaziLab8\obj\Debug\kompaziLab8.csproj.CoreCompileInputs.cache
+D:\Magomedovaraz\kompaziLab8\kompaziLab8\obj\Debug\kompaziLab8.exe
+D:\Magomedovaraz\kompaziLab8\kompaziLab8\obj\Debug\kompaziLab8.pdb

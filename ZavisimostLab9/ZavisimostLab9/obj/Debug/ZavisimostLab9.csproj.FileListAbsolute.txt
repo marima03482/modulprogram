@@ -1,0 +1,10 @@
+D:\Magomedovaraz\ZavisimostLab9\ZavisimostLab9\bin\Debug\ZavisimostLab9.exe.config
+D:\Magomedovaraz\ZavisimostLab9\ZavisimostLab9\bin\Debug\ZavisimostLab9.exe
+D:\Magomedovaraz\ZavisimostLab9\ZavisimostLab9\bin\Debug\ZavisimostLab9.pdb
+D:\Magomedovaraz\ZavisimostLab9\ZavisimostLab9\obj\Debug\ZavisimostLab9.csproj.AssemblyReference.cache
+D:\Magomedovaraz\ZavisimostLab9\ZavisimostLab9\obj\Debug\ZavisimostLab9.Form1.resources
+D:\Magomedovaraz\ZavisimostLab9\ZavisimostLab9\obj\Debug\ZavisimostLab9.Properties.Resources.resources
+D:\Magomedovaraz\ZavisimostLab9\ZavisimostLab9\obj\Debug\ZavisimostLab9.csproj.GenerateResource.cache
+D:\Magomedovaraz\ZavisimostLab9\ZavisimostLab9\obj\Debug\ZavisimostLab9.csproj.CoreCompileInputs.cache
+D:\Magomedovaraz\ZavisimostLab9\ZavisimostLab9\obj\Debug\ZavisimostLab9.exe
+D:\Magomedovaraz\ZavisimostLab9\ZavisimostLab9\obj\Debug\ZavisimostLab9.pdb
