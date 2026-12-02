@@ -1,0 +1,60 @@
+Отношение между кдассами
+ -----Наследование----
+public class book
+{
+public int read { get; set; }
+public string Name { get; set; }
+}
+
+public class textbook : Book
+
+{
+public string read { get; set; }
+
+}
+
+----Ассоциация----
+public class Book
+{
+
+}
+class Textbook 
+{
+public Book Book { get; set; }
+
+}
+
+---Агрегация---
+public abstract class Book
+
+{}
+
+public class Textbook 
+
+{
+
+Book auto Book;
+
+{
+public Book (Book book1)
+
+{
+auto Book = book1;
+
+}
+}
+
+---Компазиция---
+public class Book 
+{}
+
+public class Textbook
+{
+
+Book book;
+public Book()
+{
+book = new Book();
+}
+
+
