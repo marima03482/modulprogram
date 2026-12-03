@@ -1,0 +1,10 @@
+D:\Magomedovaraz\Lab11\Lab11\bin\Debug\Lab11.exe.config
+D:\Magomedovaraz\Lab11\Lab11\bin\Debug\Lab11.exe
+D:\Magomedovaraz\Lab11\Lab11\bin\Debug\Lab11.pdb
+D:\Magomedovaraz\Lab11\Lab11\obj\Debug\Lab11.csproj.AssemblyReference.cache
+D:\Magomedovaraz\Lab11\Lab11\obj\Debug\Lab11.Form1.resources
+D:\Magomedovaraz\Lab11\Lab11\obj\Debug\Lab11.Properties.Resources.resources
+D:\Magomedovaraz\Lab11\Lab11\obj\Debug\Lab11.csproj.GenerateResource.cache
+D:\Magomedovaraz\Lab11\Lab11\obj\Debug\Lab11.csproj.CoreCompileInputs.cache
+D:\Magomedovaraz\Lab11\Lab11\obj\Debug\Lab11.exe
+D:\Magomedovaraz\Lab11\Lab11\obj\Debug\Lab11.pdb
