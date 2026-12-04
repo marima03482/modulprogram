@@ -1,0 +1,10 @@
+D:\Magomedovaraz\Lab13ISP\Lab13ISP\bin\Debug\Lab13ISP.exe.config
+D:\Magomedovaraz\Lab13ISP\Lab13ISP\bin\Debug\Lab13ISP.exe
+D:\Magomedovaraz\Lab13ISP\Lab13ISP\bin\Debug\Lab13ISP.pdb
+D:\Magomedovaraz\Lab13ISP\Lab13ISP\obj\Debug\Lab13ISP.csproj.AssemblyReference.cache
+D:\Magomedovaraz\Lab13ISP\Lab13ISP\obj\Debug\Lab13ISP.Form1.resources
+D:\Magomedovaraz\Lab13ISP\Lab13ISP\obj\Debug\Lab13ISP.Properties.Resources.resources
+D:\Magomedovaraz\Lab13ISP\Lab13ISP\obj\Debug\Lab13ISP.csproj.GenerateResource.cache
+D:\Magomedovaraz\Lab13ISP\Lab13ISP\obj\Debug\Lab13ISP.csproj.CoreCompileInputs.cache
+D:\Magomedovaraz\Lab13ISP\Lab13ISP\obj\Debug\Lab13ISP.exe
+D:\Magomedovaraz\Lab13ISP\Lab13ISP\obj\Debug\Lab13ISP.pdb
